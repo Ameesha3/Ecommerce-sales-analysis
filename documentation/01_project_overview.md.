@@ -1,0 +1,120 @@
+# Project Overview – E-Commerce Sales Analytics
+
+## 1. Introduction
+
+E-Commerce Sales Analytics is an end-to-end data analytics project developed to analyze sales transactions and identify meaningful business patterns.
+
+The project uses Python for data profiling and preparation, MySQL for business-focused analysis, and Power BI for interactive visualization.
+
+The objective is to transform raw sales records into structured information that can help understand sales performance, product contribution, regional performance, customer purchasing behavior, and operational metrics.
+
+## 2. Business Problem
+
+Businesses generate large amounts of transaction data, but raw records alone do not provide a clear understanding of sales performance.
+
+This project addresses the following business requirements:
+
+- Monitor overall revenue and sales performance.
+- Identify high-performing product categories.
+- Compare revenue across geographical regions.
+- Understand customer purchasing patterns.
+- Evaluate payment-method distribution.
+- Analyze discount patterns.
+- Monitor delivery performance and customer ratings.
+
+## 3. Project Objectives
+
+1. Inspect and assess the quality of the supplied dataset.
+2. Identify missing values, duplicates, outliers, and invalid records.
+3. Prepare a validated dataset for business analysis.
+4. Use SQL to calculate business KPIs and answer analytical questions.
+5. Develop an interactive Power BI dashboard.
+6. Translate analytical results into business insights and recommendations.
+
+## 4. Tools and Technologies
+
+| Technology | Purpose |
+|---|---|
+| Python | Data profiling and preparation |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| MySQL | Business analysis and querying |
+| Power BI | Dashboard development |
+| DAX | KPI and analytical measures |
+| GitHub | Project documentation and version control |
+
+## 5. Project Workflow
+
+### Phase 1 – Python: Data Profiling and Preparation
+
+- Dataset inspection
+- Missing-value analysis
+- Duplicate checks
+- Data type validation
+- Numeric and categorical summaries
+- Outlier detection
+- Business-rule validation
+- Revenue consistency checks
+- Cleaning documentation
+- Processed CSV export
+
+### Phase 2 – MySQL: Business Analysis
+
+- Database and table preparation
+- Executive KPI calculations
+- Monthly revenue analysis
+- Product category analysis
+- Regional performance analysis
+- Customer behavior analysis
+- Discount analysis
+- Payment-method analysis
+- Delivery and customer-rating analysis
+- CTE and window-function analysis
+
+### Phase 3 – Power BI: Dashboard Development
+
+Three interactive dashboard pages were developed:
+
+**Page 1 – Overview**
+- Overall sales KPIs
+- Monthly revenue distribution
+- Revenue by product category
+- Revenue by region
+- Payment-method analysis
+
+**Page 2 – Product & Region Analysis**
+- Units sold by category
+- Category revenue by region
+- Average discount by category
+- Category and region revenue matrix
+
+**Page 3 – Customers & Operations Analysis**
+- Top 10 customers by revenue
+- Repeat and one-time customer analysis
+- Customer rating distribution
+- Delivery performance by region
+- Average rating by delivery duration
+- Average rating by region
+
+## 6. Expected Project Outcomes
+
+- A documented data preparation workflow.
+- A processed dataset suitable for analytical queries.
+- SQL queries addressing business questions.
+- An interactive three-page Power BI dashboard.
+- Quantified business findings and recommendations.
+- Reproducible project documentation.
+
+## 7. Analytical Scope
+
+The project focuses on descriptive analytics. It identifies patterns and relationships in the available transaction data.
+
+It does not attempt to predict future sales, establish causal relationships, or calculate profitability because the necessary cost and operating information is not available.
+
+## 8. Dataset Considerations
+
+The supplied dataset contains 5,000 records and 12 columns.
+
+Its provenance has not been independently verified. The date distribution is unusual, and future-dated records were identified relative to the original analysis reference date.
+
+These considerations are documented so that the analytical findings are interpreted within the limitations of the available data.
