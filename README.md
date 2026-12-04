@@ -160,7 +160,7 @@ An interactive three-page dashboard was developed to present the analysis.
 - Customer Rating
 - Payment Method
 
-![Overview Dashboard](screenshots/overview.png)
+![Overview Dashboard](https://github.com/Ameesha3/Ecommerce-sales-analysis/blob/main/Overview(Page1).png)
 
 #### Page 2 — Product & Region Analysis
 
@@ -176,7 +176,7 @@ An interactive three-page dashboard was developed to present the analysis.
 - Region
 - Product Category
 
-![Product and Region Dashboard](screenshots/product_region_analysis.png)
+![Product and Region Dashboard](https://github.com/Ameesha3/Ecommerce-sales-analysis/blob/main/Product%20%26%20region%20Analaysis(Page2).png)
 
 #### Page 3 — Customers & Operations Analysis
 
@@ -196,7 +196,7 @@ An interactive three-page dashboard was developed to present the analysis.
 - Delivery Days
 - Year
 
-![Customer and Operations Dashboard](screenshots/customers_operations_analysis.png)
+![Customer and Operations Dashboard]( https://github.com/Ameesha3/Ecommerce-sales-analysis/blob/main/Customers%20%26%20Operation%20Analysis(Page3).png)
 
 *Dashboard note: The customer classification and rating visuals should be checked against their underlying Power BI measures and SQL results before using them for numerical business conclusions.*
 
@@ -577,10 +577,6 @@ ecommerce-sales-analytics/
 6. Refresh the dataset connection if required.
 7. Explore the dashboard using the available slicers.
 
-
- ## Screeshots: https://github.com/Ameesha3/Ecommerce-sales-analysis/blob/main/Overview(Page1).png
- https://github.com/Ameesha3/Ecommerce-sales-analysis/blob/main/Product%20%26%20region%20Analaysis(Page2).png
- https://github.com/Ameesha3/Ecommerce-sales-analysis/blob/main/Customers%20%26%20Operation%20Analysis(Page3).png
 ## 13. Author
 
 **Ameesha Srivastav**
